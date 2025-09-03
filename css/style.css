@@ -1,0 +1,16 @@
+  .container {
+    max-width: 960px;
+  }
+  main {
+    min-height: calc(100vh - 215px);
+  }
+
+  .cont {
+    overflow: auto;
+    height: 200px;
+  }
+
+  li{
+    padding: 6px 10px;
+    border-bottom: solid 1px lightgray;
+  }
